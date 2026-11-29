@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interview Question Bank | Abdelrahman Hamdy</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#fbfbfd;--card:#fff;--line:rgba(0,0,0,.07);--line2:rgba(0,0,0,.11);--txt:#1d1d1f;--mut:#6e6e73;--dim:#aeaeb2;--blue:#0071e3;--mint:#e5f8ef;--minttx:#0d7a4f;--rose:#fdeef0;--rosetx:#c23148;--grad:linear-gradient(135deg,#5e9df5,#7c6cf0 55%,#b48cf2);--sh-lg:0 4px 20px rgba(0,0,0,.07),0 24px 70px rgba(0,0,0,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+[dir="rtl"] body,[dir="rtl"] input,[dir="rtl"] button{font-family:-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+.orb{position:fixed;border-radius:50%;filter:blur(130px);pointer-events:none;z-index:0}
+.orb.a{width:560px;height:560px;background:#dbeafe;top:-180px;left:-140px;opacity:.7}
+.orb.b{width:480px;height:480px;background:#fde8ef;bottom:-160px;right:-120px;opacity:.8}
+.orb.c{width:340px;height:340px;background:#e9e2fb;top:42%;left:52%;opacity:.55}
+#gate{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 16px}
+.topl{position:absolute;top:18px;inset-inline-end:18px}
+.lang-toggle{display:flex;background:#ededf0;border-radius:99px;padding:3px;gap:2px}
+.lang-toggle button{border:0;background:transparent;color:var(--mut);padding:6px 17px;border-radius:99px;cursor:pointer;font-size:12.5px;font-weight:650;font-family:inherit}
+.lang-toggle button.on{background:#fff;color:var(--txt);box-shadow:0 2px 8px rgba(0,0,0,.09)}
+.brand{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:22px}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:15px;color:#fff;box-shadow:0 6px 18px rgba(124,108,240,.35)}
+.brand b{font-size:18px;display:block;letter-spacing:-.2px}
+.brand span{font-size:12px;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--sh-lg);width:100%;max-width:400px}
+.card h1{font-size:22px;letter-spacing:-.3px;margin-bottom:6px}
+.card p.sub{color:var(--mut);font-size:13.5px;line-height:1.55;margin-bottom:18px}
+.tabs{display:flex;background:#f1f1f4;border-radius:99px;padding:3px;margin-bottom:18px}
+.tabs button{flex:1;border:0;background:transparent;padding:9px;border-radius:99px;font-size:13.5px;font-weight:650;color:var(--mut);cursor:pointer;font-family:inherit}
+.tabs button.on{background:#fff;color:var(--txt);box-shadow:0 2px 8px rgba(0,0,0,.09)}
+label{display:block;font-size:12.5px;font-weight:650;color:var(--mut);margin:12px 0 6px}
+input[type=email],input[type=password]{width:100%;border:1px solid var(--line2);background:#fafafc;border-radius:14px;padding:12px 14px;font-size:15px;outline:0;font-family:inherit;color:var(--txt)}
+input:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(0,113,227,.12)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:99px;padding:12px 26px;font-size:14px;font-weight:650;cursor:pointer;font-family:inherit}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 6px 18px rgba(0,113,227,.3)}
+.btn.gho{background:#f1f1f4;color:var(--txt)}
+.btn.full{width:100%;margin-top:18px}
+.btn[disabled]{opacity:.6}
+.msg{margin-top:14px;font-size:13px;border-radius:12px;padding:10px 12px;line-height:1.5;display:none}
+.msg.err{display:block;background:var(--rose);color:var(--rosetx)}
+.foot{text-align:center;color:var(--dim);font-size:12px;margin-top:26px}
+.foot b{color:var(--mut)}
+.spin{width:30px;height:30px;border-radius:50%;border:3px solid #e4e4ea;border-top-color:var(--blue);animation:sp 1s linear infinite;margin:0 auto 14px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.center{text-align:center}
+#appframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:var(--bg);z-index:5;display:none}
+#so-chip{position:fixed;bottom:14px;inset-inline-end:14px;z-index:50;display:none;border:1px solid var(--line2);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:var(--mut);border-radius:99px;padding:7px 14px;font-size:12px;font-weight:650;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.08);font-family:inherit}
+#so-chip:hover{color:var(--rosetx)}
+</style>
+</head>
+<body>
+<div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+<div id="gate"></div>
+<iframe id="appframe" title="Interview Question Bank"></iframe>
+<button id="so-chip" type="button"></button>
+<script>
+(function(){
+"use strict";
+var SB="https://gdliaknmkcxvugzkcxxp.supabase.co";
+var ANON="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdkbGlha25ta2N4dnVnemtjeHhwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUzMTIyMTgsImV4cCI6MjExMDg4ODIxOH0.Ad05BrcqRpf_efvnhr_3DSsffOha-gShDvnpDS4q5wc";
+var SESSKEY="iqb_auth_session", LANGKEY="iqb_auth_lang";
+
+var I={en:{
+ tag:"Private study site",signin:"Sign in",signup:"Create account",email:"Email",pw:"Password",pw2:"Confirm password",
+ t_in:"Welcome back",s_in:"Sign in to open the question bank.",t_up:"Create your account",s_up:"Sign up, then wait for the admin to approve your access.",
+ go_in:"Sign in",go_up:"Create account",busy:"One moment...",
+ e_fill:"Enter your email and password.",e_match:"The two passwords do not match.",e_short:"Password must be at least 8 characters.",e_bad:"Email or password is incorrect.",e_exists:"This email is already registered. Use Sign in instead.",e_net:"Could not reach the server. Check your connection and try again.",e_gen:"Something went wrong. Please try again.",
+ pend_t:"Waiting for approval",pend_p:"Your account is created. The admin needs to approve your access before you can open the site. Check again in a little while.",removed_p:"Your access to this site is not active. Contact the admin if you think this is a mistake.",
+ check:"Check again",signout:"Sign out",loading:"Loading the question bank..."
+},ar:{
+ tag:"موقع خاص للمذاكرة",signin:"تسجيل الدخول",signup:"إنشاء حساب",email:"البريد الإلكتروني",pw:"كلمة المرور",pw2:"تأكيد كلمة المرور",
+ t_in:"أهلًا بعودتك",s_in:"سجّل الدخول لفتح بنك الأسئلة.",t_up:"أنشئ حسابك",s_up:"سجّل حسابًا جديدًا ثم انتظر موافقة المشرف على دخولك.",
+ go_in:"دخول",go_up:"إنشاء حساب",busy:"لحظة...",
+ e_fill:"اكتب البريد الإلكتروني وكلمة المرور.",e_match:"كلمتا المرور غير متطابقتين.",e_short:"كلمة المرور يجب ألا تقل عن 8 أحرف.",e_bad:"البريد الإلكتروني أو كلمة المرور غير صحيحة.",e_exists:"هذا البريد مسجّل بالفعل. استخدم تسجيل الدخول.",e_net:"تعذّر الوصول إلى الخادم. تأكد من الاتصال وحاول مرة أخرى.",e_gen:"حدث خطأ ما. حاول مرة أخرى.",
+ pend_t:"في انتظار الموافقة",pend_p:"تم إنشاء حسابك. يحتاج المشرف إلى الموافقة على دخولك قبل أن تفتح الموقع. تحقق مرة أخرى بعد قليل.",removed_p:"دخولك إلى هذا الموقع غير مفعّل. تواصل مع المشرف إذا كان ذلك خطأ.",
+ check:"تحقق مرة أخرى",signout:"تسجيل الخروج",loading:"جارٍ تحميل بنك الأسئلة..."
+}};
+function ls(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lset(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function ldel(k){try{localStorage.removeItem(k)}catch(e){}}
+var lang=ls(LANGKEY)==="ar"?"ar":"en";
+function t(k){return (I[lang]&&I[lang][k])||I.en[k]||k}
+function applyDir(){document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr"}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var $=function(s){return document.querySelector(s)};
+var gate=$("#gate"), frame=$("#appframe"), chip=$("#so-chip");
+
+var sess=null;
+function loadSess(){try{sess=JSON.parse(ls(SESSKEY))}catch(e){sess=null}}
+function saveSess(s){sess=s;if(s)lset(SESSKEY,JSON.stringify(s));else ldel(SESSKEY)}
+function toSess(r){return{access_token:r.access_token,refresh_token:r.refresh_token,expires_at:Date.now()+(r.expires_in||3600)*1000-30000,user:r.user}}
+async function auth(path,body,method,token){
+  var h={"apikey":ANON,"Content-Type":"application/json"};if(token)h.Authorization="Bearer "+token;
+  var r=await fetch(SB+"/auth/v1/"+path,{method:method||"POST",headers:h,body:body?JSON.stringify(body):undefined});
+  var j={};try{j=await r.json()}catch(e){}
+  if(!r.ok){var er=new Error(j.msg||j.error_description||j.message||"error");er.code=j.error_code||j.code||r.status;er.status=r.status;throw er}
+  return j;
+}
+async function ensureToken(){
+  if(!sess)throw new Error("nosess");
+  if(Date.now()<sess.expires_at)return sess.access_token;
+  try{var r=await auth("token?grant_type=refresh_token",{refresh_token:sess.refresh_token});saveSess(toSess(r));return sess.access_token}
+  catch(e){if(e.status&&e.status<500){await hardSignOut(true)}throw e}
+}
+async function rest(path,opt){
+  opt=opt||{};var tk=await ensureToken();
+  var h={"apikey":ANON,"Authorization":"Bearer "+tk,"Content-Type":"application/json"};
+  var r=await fetch(SB+"/rest/v1/"+path,{method:opt.method||"GET",headers:h,body:opt.body!==undefined?JSON.stringify(opt.body):undefined});
+  var txt=await r.text();var j=null;try{j=txt?JSON.parse(txt):null}catch(e){}
+  if(!r.ok){var er=new Error((j&&(j.message||j.msg))||"error");er.status=r.status;throw er}
+  return j;
+}
+function rpc(name,args){return rest("rpc/"+name,{method:"POST",body:args||{}})}
+
+function shell(inner){
+  applyDir();
+  gate.innerHTML='<div class="topl"><div class="lang-toggle"><button id="l-en" type="button" class="'+(lang==="en"?"on":"")+'">English</button><button id="l-ar" type="button" class="'+(lang==="ar"?"on":"")+'">عربي</button></div></div>'+
+   '<div class="brand"><div class="logo">IQB</div><div><b>Interview Question Bank</b><span>'+t("tag")+'</span></div></div>'+inner+
+   '<div class="foot"><b>&copy; 2026 Abdelrahman Hamdy (عبد الرحمن حمدي)</b> &middot; All rights reserved</div>';
+  $("#l-en").onclick=function(){setLang("en")};$("#l-ar").onclick=function(){setLang("ar")};
+}
+var rerender=null;
+function setLang(l){lang=l;lset(LANGKEY,l);if(rerender)rerender()}
+function showLoading(){rerender=showLoading;shell('<div class="card center"><div class="spin"></div><p class="sub" style="margin:0">'+t("loading")+'</p></div>')}
+var mode="in";
+function showAuth(note){
+  rerender=function(){showAuth()};
+  var up=mode==="up";
+  shell('<div class="card"><h1>'+t(up?"t_up":"t_in")+'</h1><p class="sub">'+t(up?"s_up":"s_in")+'</p>'+
+   '<div class="tabs"><button id="tb-in" type="button" class="'+(up?"":"on")+'">'+t("signin")+'</button><button id="tb-up" type="button" class="'+(up?"on":"")+'">'+t("signup")+'</button></div>'+
+   '<form id="af" novalidate><label for="em">'+t("email")+'</label><input id="em" type="email" autocomplete="email" inputmode="email" dir="ltr">'+
+   '<label for="pw">'+t("pw")+'</label><input id="pw" type="password" autocomplete="'+(up?"new-password":"current-password")+'" dir="ltr">'+
+   (up?'<label for="pw2">'+t("pw2")+'</label><input id="pw2" type="password" autocomplete="new-password" dir="ltr">':'')+
+   '<button class="btn pri full" id="go" type="submit">'+t(up?"go_up":"go_in")+'</button><div class="msg" id="mg"></div></form></div>');
+  $("#tb-in").onclick=function(){mode="in";showAuth()};$("#tb-up").onclick=function(){mode="up";showAuth()};
+  if(note){var m=$("#mg");m.className="msg err";m.textContent=note}
+  $("#af").onsubmit=async function(ev){
+    ev.preventDefault();var em=$("#em").value.trim().toLowerCase(),pw=$("#pw").value,m=$("#mg"),b=$("#go");
+    m.className="msg";
+    if(!em||!pw){m.className="msg err";m.textContent=t("e_fill");return}
+    if(up){if(pw.length<8){m.className="msg err";m.textContent=t("e_short");return}if(pw!==$("#pw2").value){m.className="msg err";m.textContent=t("e_match");return}}
+    b.disabled=true;b.textContent=t("busy");
+    try{
+      var r;
+      if(up){
+        r=await auth("signup",{email:em,password:pw});
+        if(!r.access_token){r=await auth("token?grant_type=password",{email:em,password:pw})}
+      }else r=await auth("token?grant_type=password",{email:em,password:pw});
+      saveSess(toSess(r));boot();
+    }catch(e){
+      b.disabled=false;b.textContent=t(up?"go_up":"go_in");m.className="msg err";
+      var c=String(e.code||"");
+      if(e instanceof TypeError)m.textContent=t("e_net");
+      else if(c==="user_already_exists"||c==="email_exists"||/already/i.test(e.message))m.textContent=t("e_exists");
+      else if(c==="invalid_credentials"||e.status===400)m.textContent=up&&!/already/i.test(e.message)?(e.message||t("e_gen")):t("e_bad");
+      else m.textContent=t("e_gen");
+    }
+  };
+}
+function showPending(removed){
+  rerender=function(){showPending(removed)};
+  var em=sess&&sess.user&&sess.user.email||"";
+  shell('<div class="card center"><h1>'+t("pend_t")+'</h1><p class="sub" style="margin-top:8px">'+t(removed?"removed_p":"pend_p")+'</p><p class="sub" dir="ltr" style="font-weight:650;color:var(--txt)">'+esc(em)+'</p>'+
+   '<button class="btn pri full" id="chk" type="button">'+t("check")+'</button><button class="btn gho full" id="so" type="button" style="margin-top:10px">'+t("signout")+'</button></div>');
+  $("#chk").onclick=function(){boot()};$("#so").onclick=function(){hardSignOut()};
+}
+
+var accessTimer=null, blobUrl=null;
+async function boot(){
+  loadSess();
+  if(!sess){showAuth();return}
+  showLoading();
+  try{
+    var u=sess.user;
+    if(!u||!u.id){u=await auth("user",null,"GET",await ensureToken());sess.user=u;saveSess(sess)}
+    var status=await rpc("my_status");
+    if(!status||!status.access){showPending();return}
+    var rows=await rest("app_content?id=eq.iqb&select=html");
+    if(!rows||!rows[0]||!rows[0].html){throw new Error("nocontent")}
+    startApp(rows[0].html);
+  }catch(e){
+    if(!sess){showAuth();return}
+    if(e instanceof TypeError){showAuth(t("e_net"));return}
+    if(e&&e.status===403){showPending(true);return}
+    showAuth(t("e_gen"));
+  }
+}
+function startApp(html){
+  gate.style.display="none";document.querySelectorAll(".orb").forEach(function(o){o.style.display="none"});
+  if(blobUrl){try{URL.revokeObjectURL(blobUrl)}catch(e){}}
+  blobUrl=URL.createObjectURL(new Blob([html],{type:"text/html"}));
+  frame.style.display="block";
+  frame.src=blobUrl;
+  chip.style.display="block";chip.textContent=t("signout");
+  chip.onclick=function(){hardSignOut()};
+  if(accessTimer)clearInterval(accessTimer);
+  accessTimer=setInterval(checkAccess,60000);
+}
+async function checkAccess(){
+  try{var s=await rpc("my_status");if(!s||!s.access){frame.style.display="none";frame.src="about:blank";chip.style.display="none";clearInterval(accessTimer);gate.style.display="";document.querySelectorAll(".orb").forEach(function(o){o.style.display=""});showPending(true)}}catch(e){}
+}
+async function hardSignOut(silent){
+  if(accessTimer)clearInterval(accessTimer);
+  try{if(sess)await auth("logout",null,"POST",sess.access_token)}catch(e){}
+  saveSess(null);
+  location.reload();
+}
+boot();
+})();
+</script>
+</body>
+</html>
